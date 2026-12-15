@@ -24,7 +24,6 @@ class User(BaseUser):
         name: The name of the current user.
         display_name: The display name of the current user.
         is_banned: If the user is banned.
-        description: The description the current user wrote for themself.
         created: When the user created their account.
         has_verified_badge: If the user has a verified badge.
     """
@@ -42,6 +41,5 @@ class User(BaseUser):
         self.name: str = data["name"]
         self.display_name: str = data["displayName"]
         self.is_banned: bool = data["isBanned"]
-        self.description: str = data["description"]
         self.created: datetime = parse(data["created"])
         self.has_verified_badge: bool = data["hasVerifiedBadge"]
